@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.svg" alt="Nityam Raghvani" width="100%" />
+</p>
+
 <!-- Banner placeholder: banner.svg will be added right here next -->
 
 I'm Nityam, a B.Tech ICT student at PDEU focused on AI/ML pipelines, problem solving, and building practical data-driven systems.
