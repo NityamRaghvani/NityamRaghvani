@@ -16,6 +16,6 @@ I'm Nityam, a B.Tech ICT student at PDEU focused on AI/ML pipelines, problem sol
 
 | Program / Event | Highlight |
 | :--- | :--- |
-| NPTEL — Introduction to Large Language Models | **Elite + Silver Medal** (Top 1% Topper out of 11,857 candidates) |
+| NPTEL — Introduction to Large Language Models | **Elite + Silver Medal** 
 | Google Cloud / Hack2skill GenAI Cohort 3 | Certified — Hands-on Generative AI & Cloud Labs |
 | ACM-PDEU LLM & RAG Workshop | Executed local RAG chatbot workflow during 2-day hands-on workshop |
