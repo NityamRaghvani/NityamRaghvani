@@ -6,7 +6,7 @@
 
 I'm Nityam, a B.Tech ICT student at PDEU focused on AI/ML pipelines, problem solving, and building practical data-driven systems.
 
-[LinkedIn](https://www.linkedin.com/in/nityam-raghvani-32877031a) · [Email](mailto:nvr9265@gmail.com)
+**[LinkedIn](https://www.linkedin.com/in/nityam-raghvani-32877031a) · [Email](mailto:nvr9265@gmail.com) · [Leetcode](https://leetcode.com/u/Nityam_Raghvani/) · [Codeforce](https://codeforces.com/profile/nityam_153)**
 
 ## Projects
 
